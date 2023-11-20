@@ -1,4 +1,4 @@
-## Introduction
+## 1. Introduction
 ### 1.1. Goal
 Open Source Intelligence refers to the collection and analysis of information about an open source, which usually includes blogs, social media, news articles, or statistical datas provided by government agencies. If an investigator uses OSINT, there are activities such as collecting details of the criminal's activities in the online community or tracking phishing sites opened by the criminal.
 
@@ -22,8 +22,6 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 ##### Dashboard 
 **OSSISTANT** uses local web server for privacy.
 
-For the beta test, instead of using Docker, you can access the web dashboard by following the link below.
-> http://13.209.168.47:3000/
 
 ##### Browser 
 **OSSISTANT** uses Chrome Extension. We recommend using the Chrome browser.
