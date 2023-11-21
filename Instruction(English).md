@@ -29,9 +29,13 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 ### 2.2. Installation Process
 **OSSISTANT** uses Chrome Extension.
 
-1. Search for OSSISTANT in the [Chrome web store](https://chromewebstore.google.com/).
-2. Move to OSSISTANT page.
-3. Click 'Add to Chrome'
+1. Download OSSISTANT(beta).zip from [drive](https://swuo365-my.sharepoint.com/:u:/g/personal/71126eun_swuo365_onmicrosoft_com/ERLn5xGWKFpPvMX0scbbl-QBDDlPXrItd_KUodR5vHp9hA?e=nRMSdM).
+2. Unzip OSSISTANT(beta).zip
+3. Go to chrome://extensions/
+4. At the top right, turn on Developer mode.
+5. Click Load unpacked.
+6. Find and select the "OSSISTANT(beta)" folder.
+7. Select "Extensions" from the Chrome browser's toolbar and pin the OSSISTANT extension.
 
 ## 3. Terms and structure
 ### 3.1. Terms
