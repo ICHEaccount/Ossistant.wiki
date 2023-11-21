@@ -34,7 +34,7 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 3. Go to chrome://extensions/
 4. At the top right, turn on Developer mode.
 5. Click Load unpacked.
-6. Find and select the "OSSISTANT(beta)" folder.
+6. Find the "extension" folder under the "OSSISTANT (beta)" folder and click on it.
 7. Select "Extensions" from the Chrome browser's toolbar and pin the OSSISTANT extension.
 
 ## 3. Terms and structure
