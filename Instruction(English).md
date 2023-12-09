@@ -29,7 +29,7 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 ### 2.2. Installation Process
 **OSSISTANT** uses Chrome Extension.
 
-1. Download OSSISTANT(beta).zip from [drive](https://swuo365-my.sharepoint.com/:f:/g/personal/71126eun_swuo365_onmicrosoft_com/EuEk19obksVNpEFYH21C2bMBMeBiqki_QPAfPDQD--rPHw?e=JL5MAd).
+1. Download OSSISTANT(beta).zip from [drive](https://swuo365-my.sharepoint.com/personal/71126eun_swuo365_onmicrosoft_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F71126eun%5Fswuo365%5Fonmicrosoft%5Fcom%2FDocuments%2FOSSISTANT%2FOSSISTANT%28beta%29%2Ezip&parent=%2Fpersonal%2F71126eun%5Fswuo365%5Fonmicrosoft%5Fcom%2FDocuments%2FOSSISTANT&ga=1).
 2. Unzip OSSISTANT(beta).zip
 3. Go to chrome://extensions/
 4. At the top right, turn on Developer mode.
