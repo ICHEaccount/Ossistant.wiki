@@ -20,7 +20,7 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 ## 2. Installation
 ### 2.1. Pre-installation
 ##### Dashboard 
-**OSSISTANT** uses local web server for privacy.
+**OSSISTANT** uses local web server for privacy. You can try beta version of dashboard on [ossistant.net](ossistant.net).
 
 
 ##### Browser 
@@ -29,7 +29,7 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 ### 2.2. Installation Process
 **OSSISTANT** uses Chrome Extension.
 
-1. Download OSSISTANT(beta).zip from [drive](https://swuo365-my.sharepoint.com/personal/71126eun_swuo365_onmicrosoft_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F71126eun%5Fswuo365%5Fonmicrosoft%5Fcom%2FDocuments%2FOSSISTANT%2FOSSISTANT%28beta%29%2Ezip&parent=%2Fpersonal%2F71126eun%5Fswuo365%5Fonmicrosoft%5Fcom%2FDocuments%2FOSSISTANT&ga=1).
+1. Download OSSISTANT(beta).zip from the [drive](https://www.google.com/url?q=https%3A%2F%2Fswuo365-my.sharepoint.com%2F%3Au%3A%2Fg%2Fpersonal%2F71126eun_swuo365_onmicrosoft_com%2FEdEqY79AtI1Li9Cs9iovrvUBbBkljyIanJZqilMmXHvYgA%3Fe%3DJ1Szjz&sa=D&sntz=1&usg=AOvVaw3ZffUBF9zTQtgp0fi6Utzo).
 2. Unzip OSSISTANT(beta).zip
 3. Go to chrome://extensions/
 4. At the top right, turn on Developer mode.
@@ -57,9 +57,9 @@ You can learn more about **OSSISTANT**'s features in `3. Terms and structure` an
 This is the first main page you'll see when you access your dashboard. 
 > In the beta test, you'll see the beta test banner first. You can access the main page by clicking the Get Started button at the bottom.
 
-You can create and manage cases. You can create cases on the left, and existing cases appear in the case list on the right.
+You can create and manage cases. You can create cases on the left, and existing cases appear in the case list on the right. By typing desire title, you can search existing cases.
 
-![image-20231114-074505](https://github.com/ICHEaccount/Ossistant/assets/65109465/1085b218-7500-4702-b3e0-33e372c3ae92)
+![image-20231114-074505](https://github.com/ICHEaccount/Ossistant/assets/93309715/79d35c36-d186-4420-b0fc-47fc7dd14f40)
 <p align="center">Fig 2. Main page</p>
 
 #### 3.2.2. Case page
@@ -69,6 +69,7 @@ When you create a new case or select an existing case, you are taken to the case
     - Data list: Manage the data you've collected. You can add your own data or modify existing data.
     - Run the tool: Apply the tool to the desired data to run it. A notification appears in the bottom right corner when the tool runs successfully or incorrectly.
     - Results list: Displays the tool run information and its results.
+    - Report: Export data in excel form. Create report document with visualization graphs.
 
 - Relationships panel: A graphical representation of the relationships between nodes.
 
@@ -77,7 +78,7 @@ When you create a new case or select an existing case, you are taken to the case
     - Suspect Timeline: Display the timeline related to the suspect's actions.
     - Domain Timeline: Display the timeline related to the domain.
 
-![image-20231114-074059](https://github.com/ICHEaccount/Ossistant/assets/65109465/81045515-3c38-4efb-9ccb-7ead5560dec0)
+![image-20231114-074059](https://github.com/ICHEaccount/Ossistant/assets/93309715/212bba54-f514-48a5-870e-2d065e4e6433)
 <p align="center">Fig 3. Case page</p>
 
 #### 3.2.3. Extension
@@ -89,7 +90,8 @@ This is the pop-up window that appears when you click the extension icon in the 
 > :warning: Before collecting data, you must create a new case by clicking the extension at the top of the browser or select an existing case through the case search.
 
 <p align="center">
-<img width="250" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/6b8f97e8-4eef-45cb-b572-185d6fdd92a5"/>
+<img width="250" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/0482efa7-ef62-4d05-b2f5-b5c1f0801072"/>
+<img width="250" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/c0f79a0f-63d5-4f91-be55-ae3a7272be94"/>
 </p>
 <p align="center">Fig 4. Extension's pop-up window</p>
 
@@ -97,7 +99,7 @@ This is the pop-up window that appears when you click the extension icon in the 
 The context menu is available when you right-click after dragging text on a web page. 
 
 <p align="center">
-<img width="400" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/138714958/d18cdbb8-4509-42c7-a90f-e2415d3adf53"/>
+<img width="250" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/6c88fb99-d45c-4597-8e12-0e808485d027"/>
 </p>
 <p align="center">Fig 5. Extension's context menu</p>
 
@@ -123,7 +125,7 @@ Creating a case can be done from the extension popup or from the dashboard. The 
 - Description: Provide a brief description of the incident. (Optional)
 
 <p align="center">
-<img width="632" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/65109465/60a48462-3f82-426e-8843-9e4d6268cb88">
+<img width="632" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/7b89bef2-2ccb-4483-8de3-2da80189934e">
 </p>
 <p align="center">Fig 7. Case creation page</p> 
 
@@ -170,7 +172,7 @@ You can delete case information from the web dashboard main page.
 The generated data is automatically reflected in the Data panel, as well as in the Relationships and Timeline.
 
 <p align="center">
-<img width="560" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/65109465/9eb2f11e-6875-4ad4-aa5d-3674802798ec">
+<img width="560" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/7833c3ba-8149-4d94-9119-be390ecd4395">
 </p> 
 <p align="center">Fig 10. Adding data on a dashboard </p>
 
@@ -199,9 +201,13 @@ The generated data is automatically reflected in the Data panel, as well as in t
 |:---:|:---:|
 |Whois|With a domain as input, you can gather a lot of information about your domain.|
 |Maigret|Enter a username to get a list of sites that might have signed up with that name.|
+|theHarvester|Find subdomain of given domain.|
+|BTC|Search transaction information of given Bitcoin address.|
+|Etherscan|Get balance of given Ethereum address.|
+|Breached Directory|Search given username/email on breached directory.|
 
 <p align="center">
-<img width="569" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/65109465/d8b00bc8-0b0a-4156-a1b7-9e13171ca056">
+<img width="569" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/d3e9d351-1821-4258-bb79-f7c76232432c">
 </p> 
 <p align="center">Fig 11. Run the tool </p>
 
@@ -211,7 +217,7 @@ You can see the results of the run by clicking the 3rd icon in the menu on the l
 > ⚠️ In the beta, you can only run the tool on one piece of data at a time.
 
 <p align="center">
-<img width="561" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/65109465/abe552e1-8080-47c3-a025-86571d8f4263">
+<img width="561" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/e564857c-753f-4700-8050-3a713c6ed6aa">
 </p> 
 <p align="center">Fig 12. Tool run results </p>
 
@@ -235,7 +241,7 @@ Modifications are automatically reflected in the relationship network and timeli
 3. <img width="12" alt="trasg" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/ce8b392d-1024-4e49-bd8f-9b09017b3c86"> Press the button to delete the data.
 
 <p align="center">
-<img width="415" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/65109465/3d54149b-fff8-43fc-a5a9-92c2a082e3a9">
+<img width="415" alt="image" src="https://github.com/ICHEaccount/Ossistant/assets/93309715/a979905e-0328-4578-a8dc-772e7a1dbd12">
 </p> 
 <p align="center">Fig 13. Selected data </p>
 
@@ -296,19 +302,19 @@ This is a description of the Timeline panel in the lower right-hand corner of th
 #### 4.5.1 Whole Timeline
 For the Whole Timeline, data with time information is grouped and visualized among nodes that have at least one and up to two connections with the Company, Person, SurfaceUser, and DarkUser labels. Each group is labeled as Event 1, Event 2, Event 3... and so on.
 
-![image-20231114-061915](https://github.com/ICHEaccount/Ossistant/assets/65109465/8b19acf5-e587-479d-ad7b-9727aa813ce3)
+![image-20231114-061915](https://github.com/ICHEaccount/Ossistant/assets/93309715/037b431b-7f7f-4647-a879-eacf106f1b19)
 <p align="center">Fig 19. Whole timline</p>
 
 #### 4.5.2 Suspect Timeline
 For the Suspect Timeline, data with time information is grouped and visualized among the nodes directly connected to SurfaceUser and DarkUser (connected once). Each group is bound by the username attribute of the SurfaceUser and DarkUser labels. 
 
-![image-20231114-061934](https://github.com/ICHEaccount/Ossistant/assets/65109465/d8e5b44f-95fd-48e8-b9b6-43ecc56510de)
+![image-20231114-061934](https://github.com/ICHEaccount/Ossistant/assets/93309715/f177c173-ff11-4b6c-b003-75ec26737762)
 <p align="center">Fig 20. Suspect timeline</p>
 
 #### 4.5.3 Domain Timeline
 For a domain timeline, when there is a Post node associated with a Domain (label) node, the data is visualized in groups. Each group is bound by the domain property of the Domain node. 
 
-![image-20231114-062115](https://github.com/ICHEaccount/Ossistant/assets/65109465/19d9deb3-7af6-4b5a-ad5b-960c1e034d5b)
+![image-20231114-062115](https://github.com/ICHEaccount/Ossistant/assets/93309715/a3051bc6-753e-45ff-a946-9a541649fc79)
 <p align="center">Fig 21. Domain timeline</p>
 
 ## 5. Others
@@ -318,3 +324,5 @@ A. Yes. Each time you access a new site, you'll need to check **Developer Tools 
 
 ### 5.2 Contacts
 e-mail: [iche230905@gmail.com](mailto:iche230905@gmail.com)
+telegram: [OSSISTANT](https://t.me/+dMt5ycMlu9QzMDA1)
+kakao open chat: [OSSISTANT](https://open.kakao.com/o/sFzJLJWf)
